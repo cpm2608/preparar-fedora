@@ -27,10 +27,3 @@ No lo ejecutes como `root`. Usa tu usuario normal; el script pedirá `sudo` al c
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/cpm2608/preparar-fedora/main/preparar-fedora.sh)
 ```
-
-### Ejecución manual
-
-```bash
-chmod +x preparar-fedora.sh
-./preparar-fedora.sh
-```
