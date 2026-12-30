@@ -22,6 +22,14 @@ Script interactivo en Bash para dejar listo **Fedora Linux (KDE Plasma)**.
 
 No lo ejecutes como `root`. Usa tu usuario normal; el script pedirá `sudo` al comenzar.
 
+### Ejecución directa (sin clonar ni descargar)
+
+```bash
+bash <(curl -fsSL https://raw.githubusercontent.com/cpm2608/preparar-fedora/main/preparar-fedora.sh)
+```
+
+### Ejecución manual
+
 ```bash
 chmod +x preparar-fedora.sh
 ./preparar-fedora.sh
